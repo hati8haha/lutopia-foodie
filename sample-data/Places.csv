@@ -1,0 +1,11 @@
+id,name,description,category,mapLink,isOwnerChoice,imageURL,lat,lng
+restaurant-1,韭菜臭豆腐,鳳林必吃的在地美味，外酥內嫩的臭豆腐配上獨特韭菜醬，是老闆娘的家傳秘方,台式小吃,https://maps.app.goo.gl/htPPNsk9DEhfnnZD8,true,
+restaurant-2,明新冰果店,超過50年的老字號，招牌花生冰磚和手工粉粿是夏日消暑聖品，林懷民也愛的好味道,冰品甜點,https://maps.app.goo.gl/htPPNsk9DEhfnnZD8,true,
+restaurant-3,滿妹豬腳,軟嫩入味的滷豬腳配上香Q米飯，客家滷汁香氣四溢，是在地人從小吃到大的好味道,客家料理,https://maps.app.goo.gl/htPPNsk9DEhfnnZD8,true,
+restaurant-4,美好花生,返鄉青年打造的藝術空間，手工花生湯溫暖人心，每一顆花生都是用心挑選,甜品飲料,https://maps.app.goo.gl/htPPNsk9DEhfnnZD8,true,
+restaurant-5,長橋米粉,在地60年老店，現炒米粉和滷味是招牌，老闆堅持手工製作每一份餐點,麵食小吃,https://maps.app.goo.gl/htPPNsk9DEhfnnZD8,false,
+restaurant-6,鳳林客家菜包,遵循古法製作的客家菜包，內餡飽滿、外皮Q彈，每天限量供應,客家小吃,https://maps.app.goo.gl/htPPNsk9DEhfnnZD8,false,
+restaurant-7,阿嬤的粄條,純手工粄條搭配特製豬油蔥，簡單卻不簡單的好滋味,客家料理,https://maps.app.goo.gl/htPPNsk9DEhfnnZD8,false,
+restaurant-8,鳳梨冰,使用在地鳳梨製作的天然剉冰，酸甜爽口，夏天必嚐,冰品甜點,https://maps.app.goo.gl/htPPNsk9DEhfnnZD8,false,
+restaurant-9,林田山咖啡,伐木時代留下的日式老屋改建，手沖咖啡配上自製蛋糕，充滿懷舊氛圍,咖啡輕食,https://maps.app.goo.gl/htPPNsk9DEhfnnZD8,false,
+restaurant-10,校長夢工廠旁小吃,位於校長夢工廠旁的在地小店，炒麵和肉圓深受遊客喜愛,台式小吃,https://maps.app.goo.gl/htPPNsk9DEhfnnZD8,false,
